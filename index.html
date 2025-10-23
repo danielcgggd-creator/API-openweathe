@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsao do tempo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <div class="box-large">
+                <h2>Digite a cidade</h2>
+                <input type="text" id="cidade" placeholder="digite a  cidade">
+                <img src="assets/loupe.png" alt="pesquisa" id="img-pesquisa" class="loup" onclick=" pesquisarcidade()">
+            </div>
+            <h2 id="nome-cidade">aracaju</h2>
+            <h2 id="temperatura">29°c</h2>
+            <h2 id="umidade">88%</h2>
+            <div class="box-small">
+                <h2 id="previsao">ensolarado</h2>
+                <img src="assets/cloud (1).png" alt="img-icon" id="img-icon">
+            </div>
+        </div>
+    </main>
+    <script src="main.js"></script>
+</body>
+
+</html>
